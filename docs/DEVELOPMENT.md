@@ -26,3 +26,14 @@ Rate limiting uses `x-real-ip`; production proxies must overwrite that header. T
 
 ## Before production
 Complete email verification, password recovery, MFA, per-reviewer identity, private evidence upload/storage, atomic transaction/reconciliation tests, the contract event indexer and TTL keeper, an independent security audit, database backup/restore testing, monitoring, incident recovery, and legal/compliance review. Do not accept real donations until these controls and all financial flows have been reviewed.
+
+## Environment variables
+
+| Variable | Required | Purpose |
+| --- | --- | --- |
+| `MONGODB_URI` | Yes | MongoDB connection string. Never commit a production URI. |
+| `STELLAR_NETWORK` | Yes | `testnet` or `public`. Keep `testnet` until production controls are complete. |
+| `STELLAR_HORIZON_URL` | Yes | Horizon endpoint matching `STELLAR_NETWORK`. |
+| `AIDFLOW_CONTRACT_ID` | No | Soroban contract ID after deployment and API integration. Empty means Horizon-only flow. |
+| `AIDFLOW_CAMPAIGN_ADMIN_TOKEN` | Yes | Server-only bootstrap token for admin campaign creation, at least 32 random characters. |
+| `AIDFLOW_REVIEW_TOKEN` | Yes | Separate server-only token for organisation and distribution review, at least 32 random characters. |
