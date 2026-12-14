@@ -68,4 +68,10 @@ Keep the application on Stellar testnet until these controls and financial flows
 - [Security policy](docs/SECURITY.md)
 - [Soroban contract](contract/README.md)
 
-No license has been selected yet. Add a license before accepting external contributions.
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, issue claiming, checks, and PR rules. Scoped open issues include good first issues with acceptance criteria.
+
+## Licence
+
+Apache-2.0. See [LICENSE](LICENSE).
