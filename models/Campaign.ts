@@ -14,6 +14,7 @@ const campaignSchema = new Schema(
     network: { type: String, enum: ['testnet', 'public'], required: true, default: 'testnet' },
     status: { type: String, enum: ['draft', 'published', 'paused', 'completed'], required: true, default: 'draft' },
     endsAt: { type: Date, required: true },
+    isDemo: { type: Boolean, default: false },
   },
   { timestamps: true, versionKey: false },
 );

@@ -122,6 +122,10 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: 'Active campaign not found.' }, { status: 404 });
     }
 
+    if (campaign.isDemo) {
+      return NextResponse.json({ error: 'Demo campaigns do not accept contributions.' }, { status: 409 });
+    }
+
     const verifiedOrganization = await OrganizationModel.findOne({
       _id: campaign.organizationId,
       status: 'verified',
