@@ -1,6 +1,7 @@
 # AidFlow
 
-**Transparent aid, delivered.** AidFlow is a Stellar-oriented donation and aid-distribution platform in active development. It aims to make contributions easier to trace and distribution records easier to review, while protecting beneficiary privacy.
+**Transparent aid, delivered.** Live demo: https://aidflow-stellar.vercel.app
+ AidFlow is a Stellar-oriented donation and aid-distribution platform in active development. It aims to make contributions easier to trace and distribution records easier to review, while protecting beneficiary privacy.
 
 ## Current implementation
 
@@ -68,4 +69,6 @@ Keep the application on Stellar testnet until these controls and financial flows
 - [Security policy](docs/SECURITY.md)
 - [Soroban contract](contract/README.md)
 
-No license has been selected yet. Add a license before accepting external contributions.
+Licensed under the [MIT License](LICENSE). See [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
+
+Live demo: https://aidflow-stellar.vercel.app
